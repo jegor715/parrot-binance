@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #004d40; /* Темно-зеленый, как на бирже */
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 20px;
+}
+
+.parrot-market {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Сводка по рынку (текущие цены) */
+#market-summary {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.stock-card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px;
+    margin: 10px;
+    min-width: 250px;
+    text-align: left;
+}
+
+.stock-name {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.stock-price {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* Цветовая индикация изменения (биржевые цвета) */
+.change-up {
+    color: #4CAF50; /* Зеленый - рост */
+}
+
+.change-down {
+    color: #F44336; /* Красный - падение */
+}
+
+/* Контейнер графика */
+.chart-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.chart-container h2 {
+    color: #004d40;
+}
+
+
